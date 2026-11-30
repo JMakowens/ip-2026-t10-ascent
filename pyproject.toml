@@ -1,11 +1,11 @@
 [project]
 name = "ascent"
 version = "0.1.0"
-description = "Add your description here"
+description = "Rocket ascend simulator"
 readme = "README.md"
 authors = [
-    { name = "hubertklinik", email = "hubert.klinik@gmail.com" }
-]
+    { name = "hubertklinik", email = "hubert.klinik@gmail.com" },
+{name="JMakowens", email = "jerzak.makmakowski@gmail.com"}]
 requires-python = ">=3.12"
 dependencies = []
 
@@ -23,3 +23,4 @@ dev = [
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+addopts = "--cov=ascent --cov-report=term-missing --cov-fail-under=90"
