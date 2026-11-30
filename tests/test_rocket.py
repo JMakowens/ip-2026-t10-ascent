@@ -1,4 +1,5 @@
 import pytest
+
 from ascent.rocket import burn_time
 
 
