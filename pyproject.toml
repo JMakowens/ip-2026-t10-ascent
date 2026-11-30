@@ -1,0 +1,32 @@
+[project]
+name = "ascent"
+version = "0.1.0"
+description = "Rocket ascend simulator"
+readme = "README.md"
+authors = [
+    { name = "hubertklinik", email = "hubert.klinik@gmail.com" },
+{name="JMakowens", email = "jerzak.makmakowski@gmail.com"}]
+requires-python = ">=3.12"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=ascent --cov-report=term-missing --cov-fail-under=90"
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B"]
