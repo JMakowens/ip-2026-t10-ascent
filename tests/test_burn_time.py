@@ -1,0 +1,26 @@
+import pytest
+from ascent.rocket import burn_time
+
+
+def test_burn_time_divides_propellant_mass_by_mass_flow_rate():
+    assert burn_time(100.0, 10.0) == pytest.approx(10.0)
+
+
+def test_burn_time_rejects_zero_propellant_mass():
+    with pytest.raises(ValueError):
+        burn_time(0.0, 10.0)
+
+
+def test_burn_time_rejects_negative_propellant_mass():
+    with pytest.raises(ValueError):
+        burn_time(-1.0, 10.0)
+
+
+def test_burn_time_rejects_zero_mass_flow_rate():
+    with pytest.raises(ValueError):
+        burn_time(100.0, 0.0)
+
+
+def test_burn_time_rejects_negative_mass_flow_rate():
+    with pytest.raises(ValueError):
+        burn_time(100.0, -10.0)
