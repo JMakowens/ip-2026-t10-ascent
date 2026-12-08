@@ -1,0 +1,7 @@
+{
+  "dry_mass_kg": 100,
+  "propellant_mass_kg": 200,
+  "thrust_n": 6000,
+  "isp_s": 220,
+  "step_s": 0.1
+}
